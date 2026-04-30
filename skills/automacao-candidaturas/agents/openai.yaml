@@ -1,0 +1,7 @@
+interface:
+  display_name: "Automacao de Candidaturas"
+  short_description: "Implementa o app de automacao de candidaturas"
+  default_prompt: "Use $automacao-candidaturas para implementar o MVP do app de automacao de candidaturas."
+
+policy:
+  allow_implicit_invocation: true
