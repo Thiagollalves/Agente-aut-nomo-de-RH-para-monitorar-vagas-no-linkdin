@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Radar de oportunidades | Demonstração local</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="radar.js"></script>
+  <script defer src="interface.js"></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="limite">
+      <span class="etiqueta">DEMONSTRAÇÃO LOCAL · DADOS FICTÍCIOS</span>
+      <h1>Radar de oportunidades</h1>
+      <p>Organize vagas e freelas, encontre duplicatas e veja o que merece uma revisão. Nenhum login, consulta externa ou candidatura.</p>
+    </div>
+  </header>
+  <main class="limite layout">
+    <section class="painel entrada" aria-labelledby="entrada">
+      <h2 id="entrada">Oportunidades de entrada</h2>
+      <p>Teste com a amostra ou cole uma lista JSON (até 100 itens) com anúncios públicos. Não inclua dados pessoais nem links de sessões privadas.</p>
+      <label for="dados">Lista em JSON</label>
+      <textarea id="dados" spellcheck="false" maxlength="400000" rows="10"></textarea>
+      <div class="acoes">
+        <button id="triar" type="button">Triar lista</button>
+        <button id="exemplo" class="secundario" type="button">Restaurar exemplo</button>
+      </div>
+      <details>
+        <summary>Campos aceitos</summary>
+        <ul>
+          <li>Texto: <code>titulo</code>, <code>fonte</code>, <code>resumo</code> e <code>url</code> (HTTPS).</li>
+          <li><code>tipo</code>: <code>freela</code> ou <code>vaga</code>.</li>
+          <li><code>modalidade</code>: <code>remoto-br</code>, <code>aracaju</code>, <code>incerta</code> ou <code>fora-do-brasil</code>.</li>
+          <li><code>escolaridade</code>: <code>nao-exige</code>, <code>incerta</code>, <code>superior-completo</code> ou <code>cursando-ou-completo</code>.</li>
+        </ul>
+      </details>
+      <p id="erro" role="alert" hidden></p>
+    </section>
+    <section class="painel" aria-labelledby="resultado">
+      <h2 id="resultado">Fila de revisão</h2>
+      <p id="contagem" role="status" aria-live="polite"></p>
+      <div class="controles">
+        <label for="filtro">Mostrar
+          <select id="filtro"><option>Tudo</option><option>Priorizar</option><option>Verificar</option><option>Não priorizar</option></select>
+        </label>
+        <button id="csv" class="secundario" type="button" disabled>Baixar CSV da fila</button>
+      </div>
+      <ul id="fila" class="fila"></ul>
+      <p class="nota">Os filtros são sugestões por palavras-chave. Abra a fonte antes de agir; o radar não confirma se o anúncio está ativo.</p>
+    </section>
+  </main>
+</body>
+</html>

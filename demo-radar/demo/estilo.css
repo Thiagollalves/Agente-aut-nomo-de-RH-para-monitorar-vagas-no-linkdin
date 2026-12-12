@@ -1,0 +1,33 @@
+:root { font-family: system-ui, sans-serif; color: #1c2833; background: #eff4f3; line-height: 1.55; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-block: .4rem .7rem; font-size: clamp(2rem, 6vw, 3.15rem); line-height: 1.12; }
+h2 { line-height: 1.25; font-size: 1.25rem; }
+.cabecalho { background: #123b35; color: #fff; padding: 2rem 0; border-bottom: 5px solid #80cab4; }
+.cabecalho p { max-width: 54ch; margin-bottom: 0; }
+.etiqueta { font-size: .78rem; font-weight: 750; letter-spacing: .07em; color: #b5e6d7; }
+.limite { width: min(1000px, calc(100% - 2rem)); margin-inline: auto; }
+.layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1rem; margin-block: 1.25rem; align-items: start; }
+.painel { border: 1px solid #cddbd7; border-radius: 1rem; background: #fff; padding: 1.1rem; min-width: 0; }
+.entrada label { font-weight: 650; display: block; margin-bottom: .25rem; }
+textarea { display: block; width: 100%; min-height: 9rem; resize: vertical; padding: .75rem; border: 1px solid #748781; border-radius: .5rem; background: #f7faf9; color: #142d28; }
+button, select { font: inherit; min-height: 2.65rem; padding: .35rem .7rem; border: 1px solid #236052; border-radius: .5rem; }
+button { font-weight: 650; background: #14604f; color: white; cursor: pointer; }
+button.secundario, select { background: white; color: #144d40; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #2366ac; outline-offset: 3px; }
+.acoes, .controles { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-block: .75rem; }
+summary { cursor: pointer; font-weight: 650; }
+code { overflow-wrap: anywhere; }
+.fila { list-style: none; padding: 0; margin: 0; }
+.fila li { border-top: 1px solid #d6e2df; padding: .75rem 0; overflow-wrap: anywhere; }
+.fila h3 { margin: .3rem 0 .15rem; font-size: 1.05rem; }
+.fila p { font-size: .91rem; margin: .25rem 0; }
+.fila a { color: #155f54; font-weight: 650; font-size: .89rem; }
+.selo { display: inline-block; font-size: .78rem; background: #e7eeec; color: #153828; padding: .14rem .52rem; border-radius: 1rem; font-weight: 750; }
+.selo.priorizar { background: #ccebdc; }
+.selo.verificar { background: #f7eac0; color: #594313; }
+.nota { margin: .8rem 0 0; color: #495d58; font-size: .87rem; }
+#erro { color: #9b2631; font-weight: 650; }
+@media (max-width: 720px) { .layout { grid-template-columns: minmax(0,1fr); } }
